@@ -1,0 +1,25 @@
+{
+  "name": "Baseball 9 Front Office Statcast",
+  "short_name": "B9 Statcast",
+  "description": "Baseball 9 個人球隊數據追蹤、球探報告、球種診斷與球員對比儀表板",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070B14",
+  "theme_color": "#070B14",
+  "icons": [
+    {
+      "src": "./icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
