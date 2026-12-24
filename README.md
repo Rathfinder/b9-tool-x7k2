@@ -20,3 +20,5 @@ npm run dev
 1. 在 GitHub 建立新 Repository 並將本專案推送至 `main` 分支。
 2. 前往 Repository 的 **Settings → Pages → Build and deployment**，將 Source 設為 **GitHub Actions**。
 3. 每次推送到 `main` 即自動建置並發布至 GitHub Pages。
+
+
